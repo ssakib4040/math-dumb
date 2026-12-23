@@ -1,11 +1,14 @@
-{
+﻿{
   "name": "math-dumb",
-  "version": "1.0.5",
-  "description": "This is a simple math nodejs package/module",
+  "version": "1.1.0",
+  "description": "Simple arithmetic and math helpers for JavaScript and TypeScript",
   "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "README.md"],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/math.test.js"
   },
   "author": "Sadman Sakib",
   "license": "ISC"
 }
+
